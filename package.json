@@ -1,0 +1,17 @@
+{
+  "name": "squish-site",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "^15.5.19",
+    "react": "^19.2.1",
+    "react-dom": "^19.2.1",
+    "three": "^0.186.1",
+    "three-mesh-bvh": "^0.9.18"
+  }
+}
